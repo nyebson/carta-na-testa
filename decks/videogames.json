@@ -2,37 +2,165 @@
   "id": "videogames",
   "title": "Jogos de Video Game",
   "cards": [
-    { "id": "super_mario", "label": "Super Mario" },
-    { "id": "minecraft", "label": "Minecraft" },
-    { "id": "gta_5", "label": "GTA V" },
-    { "id": "fortnite", "label": "Fortnite" },
-    { "id": "free_fire", "label": "Free Fire" },
-    { "id": "league_of_legends", "label": "League of Legends" },
-    { "id": "cs2", "label": "Counter-Strike" },
-    { "id": "valorant", "label": "Valorant" },
-    { "id": "fifa_ea_fc", "label": "FIFA / EA FC" },
-    { "id": "the_last_of_us", "label": "The Last of Us" },
-    { "id": "god_of_war", "label": "God of War" },
-    { "id": "red_dead_redemption_2", "label": "Red Dead Redemption 2" },
-    { "id": "zelda", "label": "The Legend of Zelda" },
-    { "id": "pokemon", "label": "Pokémon" },
-    { "id": "sonic", "label": "Sonic" },
-    { "id": "pac_man", "label": "Pac-Man" },
-    { "id": "tetris", "label": "Tetris" },
-    { "id": "street_fighter", "label": "Street Fighter" },
-    { "id": "mortal_kombat", "label": "Mortal Kombat" },
-    { "id": "resident_evil", "label": "Resident Evil" },
-    { "id": "elden_ring", "label": "Elden Ring" },
-    { "id": "the_witcher_3", "label": "The Witcher 3" },
-    { "id": "cyberpunk_2077", "label": "Cyberpunk 2077" },
-    { "id": "skyrim", "label": "Skyrim" },
-    { "id": "among_us", "label": "Among Us" },
-    { "id": "roblox", "label": "Roblox" },
-    { "id": "the_sims", "label": "The Sims" },
-    { "id": "crash_bandicoot", "label": "Crash Bandicoot" },
-    { "id": "donkey_kong", "label": "Donkey Kong" },
-    { "id": "call_of_duty", "label": "Call of Duty" },
-    { "id": "assassin_creed", "label": "Assassin's Creed" },
-    { "id": "stardew_valley", "label": "Stardew Valley" }
+    {
+      "id": "super_mario",
+      "label": "Super Mario",
+      "image": "/images/videogames/super_mario.webp"
+    },
+    {
+      "id": "minecraft",
+      "label": "Minecraft",
+      "image": "/images/videogames/minecraft.webp"
+    },
+    {
+      "id": "gta_5",
+      "label": "GTA V",
+      "image": "/images/videogames/gta_5.webp"
+    },
+    {
+      "id": "fortnite",
+      "label": "Fortnite",
+      "image": "/images/videogames/fortnite.webp"
+    },
+    {
+      "id": "free_fire",
+      "label": "Free Fire",
+      "image": "/images/videogames/free_fire.webp"
+    },
+    {
+      "id": "league_of_legends",
+      "label": "League of Legends",
+      "image": "/images/videogames/league_of_legends.webp"
+    },
+    {
+      "id": "cs2",
+      "label": "Counter-Strike",
+      "image": "/images/videogames/cs2.webp"
+    },
+    {
+      "id": "valorant",
+      "label": "Valorant",
+      "image": "/images/videogames/valorant.webp"
+    },
+    {
+      "id": "fifa_ea_fc",
+      "label": "FIFA / EA FC",
+      "image": "/images/videogames/fifa_ea_fc.webp"
+    },
+    {
+      "id": "the_last_of_us",
+      "label": "The Last of Us",
+      "image": "/images/videogames/the_last_of_us.webp"
+    },
+    {
+      "id": "god_of_war",
+      "label": "God of War",
+      "image": "/images/videogames/god_of_war.webp"
+    },
+    {
+      "id": "red_dead_redemption_2",
+      "label": "Red Dead Redemption 2",
+      "image": "/images/videogames/red_dead_redemption_2.webp"
+    },
+    {
+      "id": "zelda",
+      "label": "The Legend of Zelda",
+      "image": "/images/videogames/zelda.webp"
+    },
+    {
+      "id": "pokemon",
+      "label": "Pokémon",
+      "image": "/images/videogames/pokemon.webp"
+    },
+    {
+      "id": "sonic",
+      "label": "Sonic",
+      "image": "/images/videogames/sonic.webp"
+    },
+    {
+      "id": "pac_man",
+      "label": "Pac-Man",
+      "image": "/images/videogames/pac_man.webp"
+    },
+    {
+      "id": "tetris",
+      "label": "Tetris",
+      "image": "/images/videogames/tetris.webp"
+    },
+    {
+      "id": "street_fighter",
+      "label": "Street Fighter",
+      "image": "/images/videogames/street_fighter.webp"
+    },
+    {
+      "id": "mortal_kombat",
+      "label": "Mortal Kombat",
+      "image": "/images/videogames/mortal_kombat.webp"
+    },
+    {
+      "id": "resident_evil",
+      "label": "Resident Evil",
+      "image": "/images/videogames/resident_evil.webp"
+    },
+    {
+      "id": "elden_ring",
+      "label": "Elden Ring",
+      "image": "/images/videogames/elden_ring.webp"
+    },
+    {
+      "id": "the_witcher_3",
+      "label": "The Witcher 3",
+      "image": "/images/videogames/the_witcher_3.webp"
+    },
+    {
+      "id": "cyberpunk_2077",
+      "label": "Cyberpunk 2077",
+      "image": "/images/videogames/cyberpunk_2077.webp"
+    },
+    {
+      "id": "skyrim",
+      "label": "Skyrim",
+      "image": "/images/videogames/skyrim.webp"
+    },
+    {
+      "id": "among_us",
+      "label": "Among Us",
+      "image": "/images/videogames/among_us.webp"
+    },
+    {
+      "id": "roblox",
+      "label": "Roblox",
+      "image": "/images/videogames/roblox.webp"
+    },
+    {
+      "id": "the_sims",
+      "label": "The Sims",
+      "image": "/images/videogames/the_sims.webp"
+    },
+    {
+      "id": "crash_bandicoot",
+      "label": "Crash Bandicoot",
+      "image": "/images/videogames/crash_bandicoot.webp"
+    },
+    {
+      "id": "donkey_kong",
+      "label": "Donkey Kong",
+      "image": "/images/videogames/donkey_kong.webp"
+    },
+    {
+      "id": "call_of_duty",
+      "label": "Call of Duty",
+      "image": "/images/videogames/call_of_duty.webp"
+    },
+    {
+      "id": "assassin_creed",
+      "label": "Assassin's Creed",
+      "image": "/images/videogames/assassin_creed.webp"
+    },
+    {
+      "id": "stardew_valley",
+      "label": "Stardew Valley",
+      "image": "/images/videogames/stardew_valley.webp"
+    }
   ]
 }
