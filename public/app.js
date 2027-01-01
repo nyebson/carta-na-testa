@@ -648,6 +648,19 @@
     }
   }
 
+  // helper para criar imagem com fallback para texto
+  function createCardImage(src, alt, className, lazy = false) {
+    const img = document.createElement('img');
+    img.className = className;
+    img.src = src;
+    img.alt = alt;
+    img.decoding = 'async';
+    if (lazy) {
+      img.loading = 'lazy';
+    }
+    return img;
+  }
+
   function renderPlayersGrid(room) {
     el.playersGrid.innerHTML = '';
 
@@ -679,6 +692,15 @@
         cardLabel.textContent = '???';
       } else {
         cardLabel.textContent = p.card.label;
+        if (p.card.image) {
+          cardBox.classList.add('has-image');
+          const img = createCardImage(p.card.image, p.card.label, 'forehead-card-img', false);
+          img.addEventListener('error', () => {
+            img.remove();
+            cardBox.classList.remove('has-image');
+          });
+          cardBox.appendChild(img);
+        }
       }
 
       cardBox.appendChild(cardLabel);
@@ -788,6 +810,16 @@
       const span = document.createElement('span');
       span.className = 'board-card-text';
       span.textContent = card.label;
+
+      if (card.image) {
+        btn.classList.add('has-image');
+        const img = createCardImage(card.image, card.label, 'board-card-img', true);
+        img.addEventListener('error', () => {
+          img.remove();
+          btn.classList.remove('has-image');
+        });
+        btn.appendChild(img);
+      }
       btn.appendChild(span);
 
       btn.addEventListener('click', () => {
@@ -838,6 +870,16 @@
 
       const labelSpan = document.createElement('span');
       labelSpan.textContent = card.label;
+
+      if (card.image) {
+        btn.classList.add('has-image');
+        const img = createCardImage(card.image, card.label, 'guess-option-img', true);
+        img.addEventListener('error', () => {
+          img.remove();
+          btn.classList.remove('has-image');
+        });
+        btn.appendChild(img);
+      }
       btn.appendChild(labelSpan);
 
       if (isStruck && !isSelected) {

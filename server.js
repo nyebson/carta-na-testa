@@ -189,7 +189,11 @@ function loadDecksFromDirectory(decksDir) {
           continue;
         }
         seenIds.add(cardId);
-        validCards.push({ id: cardId, label: card.label.trim() });
+        const cardObj = { id: cardId, label: card.label.trim() };
+        if (typeof card.image === 'string' && card.image.trim()) {
+          cardObj.image = card.image.trim();
+        }
+        validCards.push(cardObj);
       }
 
       if (!isValid || validCards.length === 0) {
@@ -535,6 +539,20 @@ function shouldHideCardForViewer(room, targetPlayer, viewerPlayerId) {
 // ---------------------------------------------------------------------------
 
 /**
+ * Serializa uma carta preservando o campo opcional `image` quando presente.
+ * @param {{ id: string, label: string, image?: string }|null} card
+ * @returns {{ id: string, label: string, image?: string }|null}
+ */
+function serializeCard(card) {
+  if (!card) return null;
+  const serialized = { id: card.id, label: card.label };
+  if (typeof card.image === 'string' && card.image.trim()) {
+    serialized.image = card.image.trim();
+  }
+  return serialized;
+}
+
+/**
  * Projeta o estado da sala especificamente para um jogador (anti-cheat):
  * - Nunca expõe `sessionToken` nem `socketId`.
  * - Para o próprio jogador: envia `card: null` e `isCardHidden: true` enquanto sua carta estiver oculta.
@@ -556,7 +574,7 @@ function sanitizeRoomStateForPlayer(room, playerId) {
       isHost: p.isHost,
       isSelf,
       connected: p.connected,
-      card: isCardHidden ? null : p.card ? { id: p.card.id, label: p.card.label } : null,
+      card: isCardHidden ? null : serializeCard(p.card),
       isCardHidden,
       lives: p.lives,
       hasGuessedCorrectly: p.hasGuessedCorrectly,
@@ -577,7 +595,7 @@ function sanitizeRoomStateForPlayer(room, playerId) {
       actualCard:
         hideActualCard || !room.revealInfo.actualCard
           ? null
-          : { id: room.revealInfo.actualCard.id, label: room.revealInfo.actualCard.label },
+          : serializeCard(room.revealInfo.actualCard),
     };
   }
 
@@ -595,7 +613,7 @@ function sanitizeRoomStateForPlayer(room, playerId) {
           cardCount: room.deck.cards.length,
         }
       : null,
-    boardCards: room.boardCards.map((c) => ({ id: c.id, label: c.label })),
+    boardCards: room.boardCards.map((c) => serializeCard(c)),
     turnOrder: room.turnOrder.slice(),
     currentTurnIndex: room.currentTurnIndex,
     currentTurnPlayerId: room.currentTurnPlayerId,
@@ -996,7 +1014,7 @@ io.on('connection', (socket) => {
         ? room.boardCards[crypto.randomInt(0, room.boardCards.length)]
         : shuffledPool[i];
 
-      p.card = { id: assignedCard.id, label: assignedCard.label };
+      p.card = serializeCard(assignedCard);
       p.lives = nextOptions.livesMode === 'off' ? null : nextOptions.livesMode;
       p.hasGuessedCorrectly = false;
       p.isEliminated = false;
@@ -1158,7 +1176,7 @@ io.on('connection', (socket) => {
       eliminated: player.isEliminated,
       endsRound,
       reason,
-      actualCard: { id: player.card.id, label: player.card.label },
+      actualCard: serializeCard(player.card),
     };
 
     const sanitized = sanitizeRoomStateForPlayer(room, player.id);

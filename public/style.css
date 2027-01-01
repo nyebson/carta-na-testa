@@ -872,6 +872,25 @@ button:focus-visible {
   overflow-wrap: anywhere;
 }
 
+.forehead-card.has-image {
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+}
+
+.forehead-card-img {
+  width: 100%;
+  max-width: 180px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.forehead-card.has-image .forehead-card-label {
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+}
+
 .forehead-card-label {
   font-family: var(--font-display);
   font-size: clamp(1.55rem, 2.5vw, 2.2rem);
@@ -1042,6 +1061,30 @@ button:focus-visible {
   transition: transform 150ms var(--ease-out), background-color 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out), opacity 160ms var(--ease-out);
 }
 
+.board-card.has-image {
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px 6px 8px;
+}
+
+.board-card-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 7px;
+  display: block;
+  transition: filter 160ms var(--ease-out), opacity 160ms var(--ease-out);
+}
+
+.board-card.is-eliminated .board-card-img {
+  filter: grayscale(1) brightness(0.45);
+  opacity: 0.65;
+}
+
+.board-card.has-image .board-card-text {
+  font-size: var(--text-sm);
+}
+
 .board-card:hover {
   transform: translateY(-2px);
   border-color: var(--accent);
@@ -1147,6 +1190,24 @@ button:focus-visible {
   text-align: center;
   overflow-wrap: anywhere;
   transition: border-color 140ms var(--ease-out), background-color 140ms var(--ease-out), color 140ms var(--ease-out), transform 140ms var(--ease-out);
+}
+
+.guess-option.has-image {
+  padding: 8px 8px 10px;
+  gap: 6px;
+}
+
+.guess-option-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 7px;
+  display: block;
+}
+
+.guess-option.is-locally-struck .guess-option-img {
+  filter: grayscale(1) brightness(0.65);
+  opacity: 0.7;
 }
 
 .guess-option:hover {
@@ -1332,6 +1393,10 @@ button:focus-visible {
   .forehead-card {
     min-height: 98px;
     padding: 10px;
+  }
+
+  .forehead-card-img {
+    max-width: 112px;
   }
 
   .forehead-card-label {
