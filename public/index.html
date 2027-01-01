@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta na Testa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/socket.io/socket.io.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <span class="brand-wordmark">Carta na Testa</span>
+        <span id="topbar-room-meta" class="topbar-meta" hidden>
+          <span id="topbar-code" class="topbar-code"></span>
+          <span class="meta-sep" aria-hidden="true">/</span>
+          <span id="topbar-round"></span>
+        </span>
+      </div>
+
+      <div class="topbar-actions">
+        <span id="topbar-turn-indicator" class="topbar-turn" hidden></span>
+        <button id="btn-mute" class="icon-btn" type="button" aria-label="Silenciar sons" aria-pressed="false" title="Ativar ou silenciar sons">
+          <svg id="icon-sound-on" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg id="icon-sound-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+          <span id="mute-label" class="btn-label-desktop">Som</span>
+        </button>
+        <button id="btn-leave-room" class="ghost-btn" type="button" hidden>Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- View Inicial: Criar ou Entrar em Sala -->
+    <section id="view-home" class="view view-home">
+      <div class="home-intro">
+        <h1 class="home-title">Descubra a carta na sua testa</h1>
+        <p class="home-subtitle">Todos veem a sua carta, menos você. Faça perguntas, risque suspeitas no tabuleiro local e arrisque o palpite na sua vez.</p>
+      </div>
+
+      <div class="panel home-panel">
+        <div class="segmented-tabs" role="tablist" aria-label="Modo de entrada">
+          <button id="tab-create" class="segmented-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="form-create-room">Criar sala</button>
+          <button id="tab-join" class="segmented-tab" type="button" role="tab" aria-selected="false" aria-controls="form-join-room">Entrar em sala</button>
+        </div>
+
+        <!-- Formulário Criar Sala -->
+        <form id="form-create-room" class="stack-form" role="tabpanel" aria-labelledby="tab-create" novalidate>
+          <div class="field">
+            <label for="create-name">Seu nome</label>
+            <input id="create-name" name="playerName" type="text" maxlength="24" placeholder="Ex.: Mariana" autocomplete="nickname" required>
+          </div>
+
+          <div class="field">
+            <label for="create-deck-select">Baralho</label>
+            <select id="create-deck-select" name="deckId"></select>
+          </div>
+
+          <div id="create-custom-deck-box" class="custom-deck-box" hidden>
+            <div class="field">
+              <label for="create-custom-title">Título do baralho (opcional)</label>
+              <input id="create-custom-title" type="text" maxlength="40" placeholder="Ex.: Amigos da turma">
+            </div>
+            <div class="field">
+              <div class="label-row">
+                <label for="create-custom-words">Lista customizada (1 palavra por linha)</label>
+                <span id="create-custom-count" class="count-text">0 / 24 únicas</span>
+              </div>
+              <textarea id="create-custom-words" rows="6" placeholder="Cachorro&#10;Gato&#10;Elefante&#10;..."></textarea>
+            </div>
+          </div>
+
+          <div class="options-grid">
+            <fieldset class="field-group">
+              <legend>Tamanho do tabuleiro</legend>
+              <div class="segmented-control" data-group="create-board-size">
+                <label class="seg-option">
+                  <input type="radio" name="createBoardSize" value="24" checked>
+                  <span>24 cartas</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="createBoardSize" value="32">
+                  <span>32 cartas</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field-group">
+              <legend>Modo Vidas</legend>
+              <div class="segmented-control segmented-lives" data-group="create-lives-mode">
+                <label class="seg-option">
+                  <input type="radio" name="createLivesMode" value="off" checked>
+                  <span>Off</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="createLivesMode" value="2">
+                  <span>2</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="createLivesMode" value="3">
+                  <span>3</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="createLivesMode" value="4">
+                  <span>4</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="createLivesMode" value="5">
+                  <span>5</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <label class="switch-row" for="create-repeated-cards">
+            <span class="switch-text">
+              <strong>Permitir cartas repetidas</strong>
+              <span class="muted-line">Dois jogadores podem receber a mesma carta na testa.</span>
+            </span>
+            <input id="create-repeated-cards" type="checkbox" class="switch-input">
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+
+          <button id="btn-create-submit" class="primary-btn" type="submit">Criar sala</button>
+        </form>
+
+        <!-- Formulário Entrar em Sala -->
+        <form id="form-join-room" class="stack-form" role="tabpanel" aria-labelledby="tab-join" hidden novalidate>
+          <div class="field">
+            <label for="join-name">Seu nome</label>
+            <input id="join-name" name="playerName" type="text" maxlength="24" placeholder="Ex.: Lucas" autocomplete="nickname" required>
+          </div>
+
+          <div class="field">
+            <label for="join-code">Código da sala (4 letras)</label>
+            <input id="join-code" name="roomCode" class="code-input" type="text" maxlength="4" placeholder="ABCD" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+          </div>
+
+          <button id="btn-join-submit" class="primary-btn" type="submit">Entrar na sala</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- View Lobby -->
+    <section id="view-lobby" class="view view-lobby" hidden>
+      <div class="lobby-header">
+        <div>
+          <h1 class="page-heading">Sala pronta para começar</h1>
+          <p class="muted-line">Compartilhe o código com o grupo. De 2 a 8 jogadores.</p>
+        </div>
+        <div class="room-code-card">
+          <span class="room-code-caption">Código da sala</span>
+          <div class="room-code-row">
+            <span id="lobby-room-code" class="room-code-value">----</span>
+            <button id="btn-copy-code" class="secondary-btn" type="button">Copiar código</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="lobby-layout">
+        <div class="panel lobby-players-panel">
+          <div class="panel-head">
+            <h2 class="section-heading">Jogadores na mesa</h2>
+            <span id="lobby-player-count" class="count-text">0 / 8</span>
+          </div>
+          <ul id="lobby-players-list" class="players-roster"></ul>
+          <p id="lobby-min-warning" class="hint-line" hidden>Aguardando pelo menos 2 jogadores para iniciar a rodada.</p>
+        </div>
+
+        <div class="panel lobby-config-panel">
+          <h2 class="section-heading">Configuração da rodada</h2>
+
+          <!-- Controles do Host -->
+          <div id="lobby-host-controls" class="stack-form" hidden>
+            <div class="field">
+              <label for="lobby-deck-select">Baralho</label>
+              <select id="lobby-deck-select"></select>
+            </div>
+
+            <div id="lobby-custom-deck-box" class="custom-deck-box" hidden>
+              <div class="field">
+                <label for="lobby-custom-title">Título do baralho (opcional)</label>
+                <input id="lobby-custom-title" type="text" maxlength="40" placeholder="Ex.: Filmes clássicos">
+              </div>
+              <div class="field">
+                <div class="label-row">
+                  <label for="lobby-custom-words">Lista customizada (1 palavra por linha)</label>
+                  <span id="lobby-custom-count" class="count-text">0 / 24 únicas</span>
+                </div>
+                <textarea id="lobby-custom-words" rows="6" placeholder="Matrix&#10;Titanic&#10;Interestelar&#10;..."></textarea>
+              </div>
+            </div>
+
+            <div class="options-grid">
+              <fieldset class="field-group">
+                <legend>Tamanho do tabuleiro</legend>
+                <div class="segmented-control" data-group="lobby-board-size">
+                  <label class="seg-option">
+                    <input type="radio" name="lobbyBoardSize" value="24" checked>
+                    <span>24 cartas</span>
+                  </label>
+                  <label class="seg-option">
+                    <input type="radio" name="lobbyBoardSize" value="32">
+                    <span>32 cartas</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="field-group">
+                <legend>Modo Vidas</legend>
+                <div class="segmented-control segmented-lives" data-group="lobby-lives-mode">
+                  <label class="seg-option">
+                    <input type="radio" name="lobbyLivesMode" value="off" checked>
+                    <span>Off</span>
+                  </label>
+                  <label class="seg-option">
+                    <input type="radio" name="lobbyLivesMode" value="2">
+                    <span>2</span>
+                  </label>
+                  <label class="seg-option">
+                    <input type="radio" name="lobbyLivesMode" value="3">
+                    <span>3</span>
+                  </label>
+                  <label class="seg-option">
+                    <input type="radio" name="lobbyLivesMode" value="4">
+                    <span>4</span>
+                  </label>
+                  <label class="seg-option">
+                    <input type="radio" name="lobbyLivesMode" value="5">
+                    <span>5</span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <label class="switch-row" for="lobby-repeated-cards">
+              <span class="switch-text">
+                <strong>Permitir cartas repetidas</strong>
+                <span class="muted-line">Jogadores podem sortear a mesma carta.</span>
+              </span>
+              <input id="lobby-repeated-cards" type="checkbox" class="switch-input">
+              <span class="switch-track" aria-hidden="true"></span>
+            </label>
+
+            <button id="btn-start-round" class="primary-btn" type="button">Iniciar rodada</button>
+          </div>
+
+          <!-- Resumo somente leitura para convidados -->
+          <div id="lobby-guest-summary" class="guest-summary" hidden>
+            <dl class="summary-list">
+              <div class="summary-row">
+                <dt>Baralho</dt>
+                <dd id="summary-deck">-</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Tabuleiro</dt>
+                <dd id="summary-board-size">-</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Modo Vidas</dt>
+                <dd id="summary-lives">-</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Cartas repetidas</dt>
+                <dd id="summary-repeated">-</dd>
+              </div>
+            </dl>
+            <p class="hint-line">Aguardando o host iniciar a rodada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View Mesa de Jogo (ASSIGN_CARDS, PLAYING, REVEAL, ROUND_END) -->
+    <section id="view-game" class="view view-game" hidden>
+      <!-- Banner de Fase / Turno / Resultado -->
+      <div id="phase-banner" class="phase-banner" role="status" aria-live="polite">
+        <div class="phase-banner-copy">
+          <h1 id="phase-title" class="phase-title">Distribuindo cartas</h1>
+          <p id="phase-description" class="phase-desc"></p>
+        </div>
+        <div id="phase-actions" class="phase-actions">
+          <button id="btn-skip-reveal" class="secondary-btn" type="button" hidden>Continuar</button>
+          <button id="btn-reset-round" class="primary-btn" type="button" hidden>Nova rodada</button>
+        </div>
+      </div>
+
+      <!-- Mesa de Jogadores -->
+      <section class="table-section" aria-label="Cartas na testa dos jogadores">
+        <div id="players-grid" class="players-grid"></div>
+
+        <!-- Barra de Ações do Jogador no Turno -->
+        <div id="turn-actions" class="turn-actions" hidden>
+          <button id="btn-open-guess" class="primary-btn" type="button">Adivinhar minha carta</button>
+          <button id="btn-next-turn" class="secondary-btn" type="button">Passar a vez</button>
+        </div>
+      </section>
+
+      <!-- Grid de Eliminação 100% Local -->
+      <section id="elimination-section" class="elimination-section" aria-label="Tabuleiro de eliminação local">
+        <div class="elimination-head">
+          <div>
+            <h2 class="section-heading">Tabuleiro de eliminação</h2>
+            <p class="muted-line">Toque nas cartas para riscar ou virar. Suas marcações ficam salvas só no seu aparelho.</p>
+          </div>
+          <div class="elimination-meta">
+            <span id="remaining-counter" class="remaining-counter">0 / 0 restantes</span>
+            <button id="btn-reset-eliminations" class="ghost-btn" type="button">Restaurar todas</button>
+          </div>
+        </div>
+
+        <div class="search-bar">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="board-search" type="search" placeholder="Buscar carta no tabuleiro..." autocomplete="off">
+        </div>
+
+        <div id="elimination-grid" class="elimination-grid"></div>
+        <p id="board-empty-search" class="hint-line" hidden>Nenhuma carta encontrada para essa busca.</p>
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal de Palpite Secreto -->
+  <div id="guess-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="guess-modal-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="guess-modal-title" class="section-heading">Adivinhar minha carta</h2>
+          <p class="muted-line">Escolha exatamente 1 carta do tabuleiro para arriscar o palpite.</p>
+        </div>
+        <button id="btn-close-guess" class="icon-btn" type="button" aria-label="Fechar janela de palpite">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="search-bar">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="guess-search" type="search" placeholder="Filtrar opções..." autocomplete="off">
+      </div>
+
+      <div id="guess-cards-grid" class="guess-grid" role="listbox" aria-label="Cartas disponíveis para palpite"></div>
+      <p id="guess-empty-search" class="hint-line" hidden>Nenhuma carta encontrada para esse filtro.</p>
+
+      <div class="modal-footer">
+        <span id="guess-selected-info" class="muted-line">Nenhuma carta selecionada.</span>
+        <div class="modal-footer-buttons">
+          <button id="btn-cancel-guess" class="secondary-btn" type="button">Cancelar</button>
+          <button id="btn-confirm-guess" class="primary-btn" type="button" disabled>Confirmar palpite</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Camadas Globais -->
+  <div id="toast-container" class="toast-container" aria-live="assertive" aria-atomic="true"></div>
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+</body>
+</html>
