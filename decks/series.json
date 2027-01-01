@@ -2,37 +2,165 @@
   "id": "series",
   "title": "Séries",
   "cards": [
-    { "id": "breaking_bad", "label": "Breaking Bad" },
-    { "id": "stranger_things", "label": "Stranger Things" },
-    { "id": "game_of_thrones", "label": "Game of Thrones" },
-    { "id": "friends", "label": "Friends" },
-    { "id": "the_office", "label": "The Office" },
-    { "id": "la_casa_de_papel", "label": "La Casa de Papel" },
-    { "id": "round_6", "label": "Round 6" },
-    { "id": "the_last_of_us", "label": "The Last of Us" },
-    { "id": "the_walking_dead", "label": "The Walking Dead" },
-    { "id": "peaky_blinders", "label": "Peaky Blinders" },
-    { "id": "black_mirror", "label": "Black Mirror" },
-    { "id": "dark", "label": "Dark" },
-    { "id": "sherlock", "label": "Sherlock" },
-    { "id": "greys_anatomy", "label": "Grey's Anatomy" },
-    { "id": "house", "label": "Dr. House" },
-    { "id": "brooklyn_99", "label": "Brooklyn Nine-Nine" },
-    { "id": "todo_mundo_odeia_o_chris", "label": "Todo Mundo Odeia o Chris" },
-    { "id": "eu_a_patroa_e_as_criancas", "label": "Eu, a Patroa e as Crianças" },
-    { "id": "um_maluco_no_pedaco", "label": "Um Maluco no Pedaço" },
-    { "id": "chaves", "label": "Chaves" },
-    { "id": "a_grande_familia", "label": "A Grande Família" },
-    { "id": "os_simpsons", "label": "Os Simpsons" },
-    { "id": "rick_and_morty", "label": "Rick and Morty" },
-    { "id": "naruto", "label": "Naruto" },
-    { "id": "one_piece", "label": "One Piece" },
-    { "id": "dragon_ball_z", "label": "Dragon Ball Z" },
-    { "id": "attack_on_titan", "label": "Attack on Titan" },
-    { "id": "wandinha", "label": "Wandinha" },
-    { "id": "the_boys", "label": "The Boys" },
-    { "id": "better_call_saul", "label": "Better Call Saul" },
-    { "id": "lost", "label": "Lost" },
-    { "id": "prison_break", "label": "Prison Break" }
+    {
+      "id": "breaking_bad",
+      "label": "Breaking Bad",
+      "image": "/images/series/breaking_bad.webp"
+    },
+    {
+      "id": "stranger_things",
+      "label": "Stranger Things",
+      "image": "/images/series/stranger_things.webp"
+    },
+    {
+      "id": "game_of_thrones",
+      "label": "Game of Thrones",
+      "image": "/images/series/game_of_thrones.webp"
+    },
+    {
+      "id": "friends",
+      "label": "Friends",
+      "image": "/images/series/friends.webp"
+    },
+    {
+      "id": "the_office",
+      "label": "The Office",
+      "image": "/images/series/the_office.webp"
+    },
+    {
+      "id": "la_casa_de_papel",
+      "label": "La Casa de Papel",
+      "image": "/images/series/la_casa_de_papel.webp"
+    },
+    {
+      "id": "round_6",
+      "label": "Round 6",
+      "image": "/images/series/round_6.webp"
+    },
+    {
+      "id": "the_last_of_us",
+      "label": "The Last of Us",
+      "image": "/images/series/the_last_of_us.webp"
+    },
+    {
+      "id": "the_walking_dead",
+      "label": "The Walking Dead",
+      "image": "/images/series/the_walking_dead.webp"
+    },
+    {
+      "id": "peaky_blinders",
+      "label": "Peaky Blinders",
+      "image": "/images/series/peaky_blinders.webp"
+    },
+    {
+      "id": "black_mirror",
+      "label": "Black Mirror",
+      "image": "/images/series/black_mirror.webp"
+    },
+    {
+      "id": "dark",
+      "label": "Dark",
+      "image": "/images/series/dark.webp"
+    },
+    {
+      "id": "sherlock",
+      "label": "Sherlock",
+      "image": "/images/series/sherlock.webp"
+    },
+    {
+      "id": "greys_anatomy",
+      "label": "Grey's Anatomy",
+      "image": "/images/series/greys_anatomy.webp"
+    },
+    {
+      "id": "house",
+      "label": "Dr. House",
+      "image": "/images/series/house.webp"
+    },
+    {
+      "id": "brooklyn_99",
+      "label": "Brooklyn Nine-Nine",
+      "image": "/images/series/brooklyn_99.webp"
+    },
+    {
+      "id": "todo_mundo_odeia_o_chris",
+      "label": "Todo Mundo Odeia o Chris",
+      "image": "/images/series/todo_mundo_odeia_o_chris.webp"
+    },
+    {
+      "id": "eu_a_patroa_e_as_criancas",
+      "label": "Eu, a Patroa e as Crianças",
+      "image": "/images/series/eu_a_patroa_e_as_criancas.webp"
+    },
+    {
+      "id": "um_maluco_no_pedaco",
+      "label": "Um Maluco no Pedaço",
+      "image": "/images/series/um_maluco_no_pedaco.webp"
+    },
+    {
+      "id": "chaves",
+      "label": "Chaves",
+      "image": "/images/series/chaves.webp"
+    },
+    {
+      "id": "a_grande_familia",
+      "label": "A Grande Família",
+      "image": "/images/series/a_grande_familia.webp"
+    },
+    {
+      "id": "os_simpsons",
+      "label": "Os Simpsons",
+      "image": "/images/series/os_simpsons.webp"
+    },
+    {
+      "id": "rick_and_morty",
+      "label": "Rick and Morty",
+      "image": "/images/series/rick_and_morty.webp"
+    },
+    {
+      "id": "naruto",
+      "label": "Naruto",
+      "image": "/images/series/naruto.webp"
+    },
+    {
+      "id": "one_piece",
+      "label": "One Piece",
+      "image": "/images/series/one_piece.webp"
+    },
+    {
+      "id": "dragon_ball_z",
+      "label": "Dragon Ball Z",
+      "image": "/images/series/dragon_ball_z.webp"
+    },
+    {
+      "id": "attack_on_titan",
+      "label": "Attack on Titan",
+      "image": "/images/series/attack_on_titan.webp"
+    },
+    {
+      "id": "wandinha",
+      "label": "Wandinha",
+      "image": "/images/series/wandinha.webp"
+    },
+    {
+      "id": "the_boys",
+      "label": "The Boys",
+      "image": "/images/series/the_boys.webp"
+    },
+    {
+      "id": "better_call_saul",
+      "label": "Better Call Saul",
+      "image": "/images/series/better_call_saul.webp"
+    },
+    {
+      "id": "lost",
+      "label": "Lost",
+      "image": "/images/series/lost.webp"
+    },
+    {
+      "id": "prison_break",
+      "label": "Prison Break",
+      "image": "/images/series/prison_break.webp"
+    }
   ]
 }

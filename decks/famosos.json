@@ -2,37 +2,165 @@
   "id": "famosos",
   "title": "Famosos",
   "cards": [
-    { "id": "michael_jackson", "label": "Michael Jackson" },
-    { "id": "beyonce", "label": "Beyoncé" },
-    { "id": "taylor_swift", "label": "Taylor Swift" },
-    { "id": "freddie_mercury", "label": "Freddie Mercury" },
-    { "id": "madonna", "label": "Madonna" },
-    { "id": "elvis_presley", "label": "Elvis Presley" },
-    { "id": "rihanna", "label": "Rihanna" },
-    { "id": "lady_gaga", "label": "Lady Gaga" },
-    { "id": "ed_sheeran", "label": "Ed Sheeran" },
-    { "id": "eminem", "label": "Eminem" },
-    { "id": "shakira", "label": "Shakira" },
-    { "id": "bruno_mars", "label": "Bruno Mars" },
-    { "id": "leonardo_dicaprio", "label": "Leonardo DiCaprio" },
-    { "id": "will_smith", "label": "Will Smith" },
-    { "id": "the_rock", "label": "The Rock" },
-    { "id": "johnny_depp", "label": "Johnny Depp" },
-    { "id": "tom_cruise", "label": "Tom Cruise" },
-    { "id": "keanu_reeves", "label": "Keanu Reeves" },
-    { "id": "angelina_jolie", "label": "Angelina Jolie" },
-    { "id": "margot_robbie", "label": "Margot Robbie" },
-    { "id": "zendaya", "label": "Zendaya" },
-    { "id": "robert_downey_jr", "label": "Robert Downey Jr." },
-    { "id": "scarlett_johansson", "label": "Scarlett Johansson" },
-    { "id": "jackie_chan", "label": "Jackie Chan" },
-    { "id": "arnold_schwarzenegger", "label": "Arnold Schwarzenegger" },
-    { "id": "elon_musk", "label": "Elon Musk" },
-    { "id": "bill_gates", "label": "Bill Gates" },
-    { "id": "oprah_winfrey", "label": "Oprah Winfrey" },
-    { "id": "fernanda_montenegro", "label": "Fernanda Montenegro" },
-    { "id": "wagner_moura", "label": "Wagner Moura" },
-    { "id": "anitta", "label": "Anitta" },
-    { "id": "whindersson_nunes", "label": "Whindersson Nunes" }
+    {
+      "id": "michael_jackson",
+      "label": "Michael Jackson",
+      "image": "/images/famosos/michael_jackson.webp"
+    },
+    {
+      "id": "beyonce",
+      "label": "Beyoncé",
+      "image": "/images/famosos/beyonce.webp"
+    },
+    {
+      "id": "taylor_swift",
+      "label": "Taylor Swift",
+      "image": "/images/famosos/taylor_swift.webp"
+    },
+    {
+      "id": "freddie_mercury",
+      "label": "Freddie Mercury",
+      "image": "/images/famosos/freddie_mercury.webp"
+    },
+    {
+      "id": "madonna",
+      "label": "Madonna",
+      "image": "/images/famosos/madonna.webp"
+    },
+    {
+      "id": "elvis_presley",
+      "label": "Elvis Presley",
+      "image": "/images/famosos/elvis_presley.webp"
+    },
+    {
+      "id": "rihanna",
+      "label": "Rihanna",
+      "image": "/images/famosos/rihanna.webp"
+    },
+    {
+      "id": "lady_gaga",
+      "label": "Lady Gaga",
+      "image": "/images/famosos/lady_gaga.webp"
+    },
+    {
+      "id": "ed_sheeran",
+      "label": "Ed Sheeran",
+      "image": "/images/famosos/ed_sheeran.webp"
+    },
+    {
+      "id": "eminem",
+      "label": "Eminem",
+      "image": "/images/famosos/eminem.webp"
+    },
+    {
+      "id": "shakira",
+      "label": "Shakira",
+      "image": "/images/famosos/shakira.webp"
+    },
+    {
+      "id": "bruno_mars",
+      "label": "Bruno Mars",
+      "image": "/images/famosos/bruno_mars.webp"
+    },
+    {
+      "id": "leonardo_dicaprio",
+      "label": "Leonardo DiCaprio",
+      "image": "/images/famosos/leonardo_dicaprio.webp"
+    },
+    {
+      "id": "will_smith",
+      "label": "Will Smith",
+      "image": "/images/famosos/will_smith.webp"
+    },
+    {
+      "id": "the_rock",
+      "label": "The Rock",
+      "image": "/images/famosos/the_rock.webp"
+    },
+    {
+      "id": "johnny_depp",
+      "label": "Johnny Depp",
+      "image": "/images/famosos/johnny_depp.webp"
+    },
+    {
+      "id": "tom_cruise",
+      "label": "Tom Cruise",
+      "image": "/images/famosos/tom_cruise.webp"
+    },
+    {
+      "id": "keanu_reeves",
+      "label": "Keanu Reeves",
+      "image": "/images/famosos/keanu_reeves.webp"
+    },
+    {
+      "id": "angelina_jolie",
+      "label": "Angelina Jolie",
+      "image": "/images/famosos/angelina_jolie.webp"
+    },
+    {
+      "id": "margot_robbie",
+      "label": "Margot Robbie",
+      "image": "/images/famosos/margot_robbie.webp"
+    },
+    {
+      "id": "zendaya",
+      "label": "Zendaya",
+      "image": "/images/famosos/zendaya.webp"
+    },
+    {
+      "id": "robert_downey_jr",
+      "label": "Robert Downey Jr.",
+      "image": "/images/famosos/robert_downey_jr.webp"
+    },
+    {
+      "id": "scarlett_johansson",
+      "label": "Scarlett Johansson",
+      "image": "/images/famosos/scarlett_johansson.webp"
+    },
+    {
+      "id": "jackie_chan",
+      "label": "Jackie Chan",
+      "image": "/images/famosos/jackie_chan.webp"
+    },
+    {
+      "id": "arnold_schwarzenegger",
+      "label": "Arnold Schwarzenegger",
+      "image": "/images/famosos/arnold_schwarzenegger.webp"
+    },
+    {
+      "id": "elon_musk",
+      "label": "Elon Musk",
+      "image": "/images/famosos/elon_musk.webp"
+    },
+    {
+      "id": "bill_gates",
+      "label": "Bill Gates",
+      "image": "/images/famosos/bill_gates.webp"
+    },
+    {
+      "id": "oprah_winfrey",
+      "label": "Oprah Winfrey",
+      "image": "/images/famosos/oprah_winfrey.webp"
+    },
+    {
+      "id": "fernanda_montenegro",
+      "label": "Fernanda Montenegro",
+      "image": "/images/famosos/fernanda_montenegro.webp"
+    },
+    {
+      "id": "wagner_moura",
+      "label": "Wagner Moura",
+      "image": "/images/famosos/wagner_moura.webp"
+    },
+    {
+      "id": "anitta",
+      "label": "Anitta",
+      "image": "/images/famosos/anitta.webp"
+    },
+    {
+      "id": "whindersson_nunes",
+      "label": "Whindersson Nunes",
+      "image": "/images/famosos/whindersson_nunes.webp"
+    }
   ]
 }

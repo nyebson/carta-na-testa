@@ -2,37 +2,165 @@
   "id": "filmes",
   "title": "Filmes",
   "cards": [
-    { "id": "titanic", "label": "Titanic" },
-    { "id": "matrix", "label": "Matrix" },
-    { "id": "harry_potter", "label": "Harry Potter" },
-    { "id": "senhor_dos_aneis", "label": "O Senhor dos Anéis" },
-    { "id": "star_wars", "label": "Star Wars" },
-    { "id": "jurassic_park", "label": "Jurassic Park" },
-    { "id": "de_volta_para_o_futuro", "label": "De Volta para o Futuro" },
-    { "id": "o_poderoso_chefao", "label": "O Poderoso Chefão" },
-    { "id": "forrest_gump", "label": "Forrest Gump" },
-    { "id": "clube_da_luta", "label": "Clube da Luta" },
-    { "id": "a_origem", "label": "A Origem" },
-    { "id": "interestelar", "label": "Interestelar" },
-    { "id": "avatar", "label": "Avatar" },
-    { "id": "vingadores", "label": "Vingadores: Ultimato" },
-    { "id": "homem_aranha", "label": "Homem-Aranha" },
-    { "id": "coringa", "label": "Coringa" },
-    { "id": "batman_cavaleiro_das_trevas", "label": "Batman: O Cavaleiro das Trevas" },
-    { "id": "rei_leao", "label": "O Rei Leão" },
-    { "id": "toy_story", "label": "Toy Story" },
-    { "id": "shrek", "label": "Shrek" },
-    { "id": "procurando_nemo", "label": "Procurando Nemo" },
-    { "id": "frozen", "label": "Frozen" },
-    { "id": "divertida_mente", "label": "Divertida Mente" },
-    { "id": "a_viagem_de_chihiro", "label": "A Viagem de Chihiro" },
-    { "id": "cidade_de_deus", "label": "Cidade de Deus" },
-    { "id": "tropa_de_elite", "label": "Tropa de Elite" },
-    { "id": "o_auto_da_compadecida", "label": "O Auto da Compadecida" },
-    { "id": "tubarao", "label": "Tubarão" },
-    { "id": "rocky", "label": "Rocky" },
-    { "id": "velozes_e_furiosos", "label": "Velozes e Furiosos" },
-    { "id": "piratas_do_caribe", "label": "Piratas do Caribe" },
-    { "id": "panico", "label": "Pânico" }
+    {
+      "id": "titanic",
+      "label": "Titanic",
+      "image": "/images/filmes/titanic.webp"
+    },
+    {
+      "id": "matrix",
+      "label": "Matrix",
+      "image": "/images/filmes/matrix.webp"
+    },
+    {
+      "id": "harry_potter",
+      "label": "Harry Potter",
+      "image": "/images/filmes/harry_potter.webp"
+    },
+    {
+      "id": "senhor_dos_aneis",
+      "label": "O Senhor dos Anéis",
+      "image": "/images/filmes/senhor_dos_aneis.webp"
+    },
+    {
+      "id": "star_wars",
+      "label": "Star Wars",
+      "image": "/images/filmes/star_wars.webp"
+    },
+    {
+      "id": "jurassic_park",
+      "label": "Jurassic Park",
+      "image": "/images/filmes/jurassic_park.webp"
+    },
+    {
+      "id": "de_volta_para_o_futuro",
+      "label": "De Volta para o Futuro",
+      "image": "/images/filmes/de_volta_para_o_futuro.webp"
+    },
+    {
+      "id": "o_poderoso_chefao",
+      "label": "O Poderoso Chefão",
+      "image": "/images/filmes/o_poderoso_chefao.webp"
+    },
+    {
+      "id": "forrest_gump",
+      "label": "Forrest Gump",
+      "image": "/images/filmes/forrest_gump.webp"
+    },
+    {
+      "id": "clube_da_luta",
+      "label": "Clube da Luta",
+      "image": "/images/filmes/clube_da_luta.webp"
+    },
+    {
+      "id": "a_origem",
+      "label": "A Origem",
+      "image": "/images/filmes/a_origem.webp"
+    },
+    {
+      "id": "interestelar",
+      "label": "Interestelar",
+      "image": "/images/filmes/interestelar.webp"
+    },
+    {
+      "id": "avatar",
+      "label": "Avatar",
+      "image": "/images/filmes/avatar.webp"
+    },
+    {
+      "id": "vingadores",
+      "label": "Vingadores: Ultimato",
+      "image": "/images/filmes/vingadores.webp"
+    },
+    {
+      "id": "homem_aranha",
+      "label": "Homem-Aranha",
+      "image": "/images/filmes/homem_aranha.webp"
+    },
+    {
+      "id": "coringa",
+      "label": "Coringa",
+      "image": "/images/filmes/coringa.webp"
+    },
+    {
+      "id": "batman_cavaleiro_das_trevas",
+      "label": "Batman: O Cavaleiro das Trevas",
+      "image": "/images/filmes/batman_cavaleiro_das_trevas.webp"
+    },
+    {
+      "id": "rei_leao",
+      "label": "O Rei Leão",
+      "image": "/images/filmes/rei_leao.webp"
+    },
+    {
+      "id": "toy_story",
+      "label": "Toy Story",
+      "image": "/images/filmes/toy_story.webp"
+    },
+    {
+      "id": "shrek",
+      "label": "Shrek",
+      "image": "/images/filmes/shrek.webp"
+    },
+    {
+      "id": "procurando_nemo",
+      "label": "Procurando Nemo",
+      "image": "/images/filmes/procurando_nemo.webp"
+    },
+    {
+      "id": "frozen",
+      "label": "Frozen",
+      "image": "/images/filmes/frozen.webp"
+    },
+    {
+      "id": "divertida_mente",
+      "label": "Divertida Mente",
+      "image": "/images/filmes/divertida_mente.webp"
+    },
+    {
+      "id": "a_viagem_de_chihiro",
+      "label": "A Viagem de Chihiro",
+      "image": "/images/filmes/a_viagem_de_chihiro.webp"
+    },
+    {
+      "id": "cidade_de_deus",
+      "label": "Cidade de Deus",
+      "image": "/images/filmes/cidade_de_deus.webp"
+    },
+    {
+      "id": "tropa_de_elite",
+      "label": "Tropa de Elite",
+      "image": "/images/filmes/tropa_de_elite.webp"
+    },
+    {
+      "id": "o_auto_da_compadecida",
+      "label": "O Auto da Compadecida",
+      "image": "/images/filmes/o_auto_da_compadecida.webp"
+    },
+    {
+      "id": "tubarao",
+      "label": "Tubarão",
+      "image": "/images/filmes/tubarao.webp"
+    },
+    {
+      "id": "rocky",
+      "label": "Rocky",
+      "image": "/images/filmes/rocky.webp"
+    },
+    {
+      "id": "velozes_e_furiosos",
+      "label": "Velozes e Furiosos",
+      "image": "/images/filmes/velozes_e_furiosos.webp"
+    },
+    {
+      "id": "piratas_do_caribe",
+      "label": "Piratas do Caribe",
+      "image": "/images/filmes/piratas_do_caribe.webp"
+    },
+    {
+      "id": "panico",
+      "label": "Pânico",
+      "image": "/images/filmes/panico.webp"
+    }
   ]
 }

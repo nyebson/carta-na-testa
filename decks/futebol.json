@@ -2,37 +2,165 @@
   "id": "futebol",
   "title": "Futebol",
   "cards": [
-    { "id": "pele", "label": "Pelé" },
-    { "id": "maradona", "label": "Maradona" },
-    { "id": "messi", "label": "Messi" },
-    { "id": "cristiano_ronaldo", "label": "Cristiano Ronaldo" },
-    { "id": "neymar", "label": "Neymar" },
-    { "id": "ronaldo_fenomeno", "label": "Ronaldo Fenômeno" },
-    { "id": "ronaldinho_gaucho", "label": "Ronaldinho Gaúcho" },
-    { "id": "romario", "label": "Romário" },
-    { "id": "zico", "label": "Zico" },
-    { "id": "kaka", "label": "Kaká" },
-    { "id": "marta", "label": "Marta" },
-    { "id": "vini_jr", "label": "Vini Jr." },
-    { "id": "mbappe", "label": "Mbappé" },
-    { "id": "haaland", "label": "Haaland" },
-    { "id": "zidane", "label": "Zidane" },
-    { "id": "buffon", "label": "Buffon" },
-    { "id": "roberto_carlos", "label": "Roberto Carlos" },
-    { "id": "cafu", "label": "Cafu" },
-    { "id": "adriano_imperador", "label": "Adriano Imperador" },
-    { "id": "rivaldo", "label": "Rivaldo" },
-    { "id": "suarez", "label": "Luis Suárez" },
-    { "id": "ibrahimovic", "label": "Ibrahimović" },
-    { "id": "lewandowski", "label": "Lewandowski" },
-    { "id": "modric", "label": "Modrić" },
-    { "id": "salah", "label": "Mohamed Salah" },
-    { "id": "manuel_neuer", "label": "Manuel Neuer" },
-    { "id": "beckham", "label": "David Beckham" },
-    { "id": "garrincha", "label": "Garrincha" },
-    { "id": "tostao", "label": "Tostão" },
-    { "id": "rogerio_ceni", "label": "Rogério Ceni" },
-    { "id": "gabigol", "label": "Gabigol" },
-    { "id": "endrick", "label": "Endrick" }
+    {
+      "id": "pele",
+      "label": "Pelé",
+      "image": "/images/futebol/pele.webp"
+    },
+    {
+      "id": "maradona",
+      "label": "Maradona",
+      "image": "/images/futebol/maradona.webp"
+    },
+    {
+      "id": "messi",
+      "label": "Messi",
+      "image": "/images/futebol/messi.webp"
+    },
+    {
+      "id": "cristiano_ronaldo",
+      "label": "Cristiano Ronaldo",
+      "image": "/images/futebol/cristiano_ronaldo.webp"
+    },
+    {
+      "id": "neymar",
+      "label": "Neymar",
+      "image": "/images/futebol/neymar.webp"
+    },
+    {
+      "id": "ronaldo_fenomeno",
+      "label": "Ronaldo Fenômeno",
+      "image": "/images/futebol/ronaldo_fenomeno.webp"
+    },
+    {
+      "id": "ronaldinho_gaucho",
+      "label": "Ronaldinho Gaúcho",
+      "image": "/images/futebol/ronaldinho_gaucho.webp"
+    },
+    {
+      "id": "romario",
+      "label": "Romário",
+      "image": "/images/futebol/romario.webp"
+    },
+    {
+      "id": "zico",
+      "label": "Zico",
+      "image": "/images/futebol/zico.webp"
+    },
+    {
+      "id": "kaka",
+      "label": "Kaká",
+      "image": "/images/futebol/kaka.webp"
+    },
+    {
+      "id": "marta",
+      "label": "Marta",
+      "image": "/images/futebol/marta.webp"
+    },
+    {
+      "id": "vini_jr",
+      "label": "Vini Jr.",
+      "image": "/images/futebol/vini_jr.webp"
+    },
+    {
+      "id": "mbappe",
+      "label": "Mbappé",
+      "image": "/images/futebol/mbappe.webp"
+    },
+    {
+      "id": "haaland",
+      "label": "Haaland",
+      "image": "/images/futebol/haaland.webp"
+    },
+    {
+      "id": "zidane",
+      "label": "Zidane",
+      "image": "/images/futebol/zidane.webp"
+    },
+    {
+      "id": "buffon",
+      "label": "Buffon",
+      "image": "/images/futebol/buffon.webp"
+    },
+    {
+      "id": "roberto_carlos",
+      "label": "Roberto Carlos",
+      "image": "/images/futebol/roberto_carlos.webp"
+    },
+    {
+      "id": "cafu",
+      "label": "Cafu",
+      "image": "/images/futebol/cafu.webp"
+    },
+    {
+      "id": "adriano_imperador",
+      "label": "Adriano Imperador",
+      "image": "/images/futebol/adriano_imperador.webp"
+    },
+    {
+      "id": "rivaldo",
+      "label": "Rivaldo",
+      "image": "/images/futebol/rivaldo.webp"
+    },
+    {
+      "id": "suarez",
+      "label": "Luis Suárez",
+      "image": "/images/futebol/suarez.webp"
+    },
+    {
+      "id": "ibrahimovic",
+      "label": "Ibrahimović",
+      "image": "/images/futebol/ibrahimovic.webp"
+    },
+    {
+      "id": "lewandowski",
+      "label": "Lewandowski",
+      "image": "/images/futebol/lewandowski.webp"
+    },
+    {
+      "id": "modric",
+      "label": "Modrić",
+      "image": "/images/futebol/modric.webp"
+    },
+    {
+      "id": "salah",
+      "label": "Mohamed Salah",
+      "image": "/images/futebol/salah.webp"
+    },
+    {
+      "id": "manuel_neuer",
+      "label": "Manuel Neuer",
+      "image": "/images/futebol/manuel_neuer.webp"
+    },
+    {
+      "id": "beckham",
+      "label": "David Beckham",
+      "image": "/images/futebol/beckham.webp"
+    },
+    {
+      "id": "garrincha",
+      "label": "Garrincha",
+      "image": "/images/futebol/garrincha.webp"
+    },
+    {
+      "id": "tostao",
+      "label": "Tostão",
+      "image": "/images/futebol/tostao.webp"
+    },
+    {
+      "id": "rogerio_ceni",
+      "label": "Rogério Ceni",
+      "image": "/images/futebol/rogerio_ceni.webp"
+    },
+    {
+      "id": "gabigol",
+      "label": "Gabigol",
+      "image": "/images/futebol/gabigol.webp"
+    },
+    {
+      "id": "endrick",
+      "label": "Endrick",
+      "image": "/images/futebol/endrick.webp"
+    }
   ]
 }

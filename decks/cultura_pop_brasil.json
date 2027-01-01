@@ -2,37 +2,165 @@
   "id": "cultura_pop_brasil",
   "title": "Cultura Pop Brasil",
   "cards": [
-    { "id": "silvio_santos", "label": "Silvio Santos" },
-    { "id": "xuxa", "label": "Xuxa" },
-    { "id": "chaves", "label": "Chaves" },
-    { "id": "chapolin", "label": "Chapolin Colorado" },
-    { "id": "seu_madruga", "label": "Seu Madruga" },
-    { "id": "monica", "label": "Mônica" },
-    { "id": "cebolinha", "label": "Cebolinha" },
-    { "id": "chico_bento", "label": "Chico Bento" },
-    { "id": "saci_perere", "label": "Saci-Pererê" },
-    { "id": "pica_pau", "label": "Pica-Pau" },
-    { "id": "ze_gotinha", "label": "Zé Gotinha" },
-    { "id": "canarinho_pistola", "label": "Canarinho Pistola" },
-    { "id": "louro_jose", "label": "Louro José" },
-    { "id": "ana_maria_braga", "label": "Ana Maria Braga" },
-    { "id": "faustao", "label": "Faustão" },
-    { "id": "didi_moco", "label": "Didi Mocó" },
-    { "id": "pele", "label": "Pelé" },
-    { "id": "neymar", "label": "Neymar" },
-    { "id": "ayrton_senna", "label": "Ayrton Senna" },
-    { "id": "anitta", "label": "Anitta" },
-    { "id": "ivete_sangalo", "label": "Ivete Sangalo" },
-    { "id": "roberto_carlos", "label": "Roberto Carlos" },
-    { "id": "alcione", "label": "Alcione" },
-    { "id": "tim_maia", "label": "Tim Maia" },
-    { "id": "gretchen", "label": "Gretchen" },
-    { "id": "ines_brasil", "label": "Inês Brasil" },
-    { "id": "casimiro", "label": "Casimiro" },
-    { "id": "nazare_confusa", "label": "Nazaré Confusa" },
-    { "id": "carminha", "label": "Carminha" },
-    { "id": "paola_bracho", "label": "Paola Bracho" },
-    { "id": "agostinho_carrara", "label": "Agostinho Carrara" },
-    { "id": "dona_herminia", "label": "Dona Hermínia" }
+    {
+      "id": "silvio_santos",
+      "label": "Silvio Santos",
+      "image": "/images/cultura_pop_brasil/silvio_santos.webp"
+    },
+    {
+      "id": "xuxa",
+      "label": "Xuxa",
+      "image": "/images/cultura_pop_brasil/xuxa.webp"
+    },
+    {
+      "id": "chaves",
+      "label": "Chaves",
+      "image": "/images/cultura_pop_brasil/chaves.webp"
+    },
+    {
+      "id": "chapolin",
+      "label": "Chapolin Colorado",
+      "image": "/images/cultura_pop_brasil/chapolin.webp"
+    },
+    {
+      "id": "seu_madruga",
+      "label": "Seu Madruga",
+      "image": "/images/cultura_pop_brasil/seu_madruga.webp"
+    },
+    {
+      "id": "monica",
+      "label": "Mônica",
+      "image": "/images/cultura_pop_brasil/monica.webp"
+    },
+    {
+      "id": "cebolinha",
+      "label": "Cebolinha",
+      "image": "/images/cultura_pop_brasil/cebolinha.webp"
+    },
+    {
+      "id": "chico_bento",
+      "label": "Chico Bento",
+      "image": "/images/cultura_pop_brasil/chico_bento.webp"
+    },
+    {
+      "id": "saci_perere",
+      "label": "Saci-Pererê",
+      "image": "/images/cultura_pop_brasil/saci_perere.webp"
+    },
+    {
+      "id": "pica_pau",
+      "label": "Pica-Pau",
+      "image": "/images/cultura_pop_brasil/pica_pau.webp"
+    },
+    {
+      "id": "ze_gotinha",
+      "label": "Zé Gotinha",
+      "image": "/images/cultura_pop_brasil/ze_gotinha.webp"
+    },
+    {
+      "id": "canarinho_pistola",
+      "label": "Canarinho Pistola",
+      "image": "/images/cultura_pop_brasil/canarinho_pistola.webp"
+    },
+    {
+      "id": "louro_jose",
+      "label": "Louro José",
+      "image": "/images/cultura_pop_brasil/louro_jose.webp"
+    },
+    {
+      "id": "ana_maria_braga",
+      "label": "Ana Maria Braga",
+      "image": "/images/cultura_pop_brasil/ana_maria_braga.webp"
+    },
+    {
+      "id": "faustao",
+      "label": "Faustão",
+      "image": "/images/cultura_pop_brasil/faustao.webp"
+    },
+    {
+      "id": "didi_moco",
+      "label": "Didi Mocó",
+      "image": "/images/cultura_pop_brasil/didi_moco.webp"
+    },
+    {
+      "id": "pele",
+      "label": "Pelé",
+      "image": "/images/cultura_pop_brasil/pele.webp"
+    },
+    {
+      "id": "neymar",
+      "label": "Neymar",
+      "image": "/images/cultura_pop_brasil/neymar.webp"
+    },
+    {
+      "id": "ayrton_senna",
+      "label": "Ayrton Senna",
+      "image": "/images/cultura_pop_brasil/ayrton_senna.webp"
+    },
+    {
+      "id": "anitta",
+      "label": "Anitta",
+      "image": "/images/cultura_pop_brasil/anitta.webp"
+    },
+    {
+      "id": "ivete_sangalo",
+      "label": "Ivete Sangalo",
+      "image": "/images/cultura_pop_brasil/ivete_sangalo.webp"
+    },
+    {
+      "id": "roberto_carlos",
+      "label": "Roberto Carlos",
+      "image": "/images/cultura_pop_brasil/roberto_carlos.webp"
+    },
+    {
+      "id": "alcione",
+      "label": "Alcione",
+      "image": "/images/cultura_pop_brasil/alcione.webp"
+    },
+    {
+      "id": "tim_maia",
+      "label": "Tim Maia",
+      "image": "/images/cultura_pop_brasil/tim_maia.webp"
+    },
+    {
+      "id": "gretchen",
+      "label": "Gretchen",
+      "image": "/images/cultura_pop_brasil/gretchen.webp"
+    },
+    {
+      "id": "ines_brasil",
+      "label": "Inês Brasil",
+      "image": "/images/cultura_pop_brasil/ines_brasil.webp"
+    },
+    {
+      "id": "casimiro",
+      "label": "Casimiro",
+      "image": "/images/cultura_pop_brasil/casimiro.webp"
+    },
+    {
+      "id": "nazare_confusa",
+      "label": "Nazaré Confusa",
+      "image": "/images/cultura_pop_brasil/nazare_confusa.webp"
+    },
+    {
+      "id": "carminha",
+      "label": "Carminha",
+      "image": "/images/cultura_pop_brasil/carminha.webp"
+    },
+    {
+      "id": "paola_bracho",
+      "label": "Paola Bracho",
+      "image": "/images/cultura_pop_brasil/paola_bracho.webp"
+    },
+    {
+      "id": "agostinho_carrara",
+      "label": "Agostinho Carrara",
+      "image": "/images/cultura_pop_brasil/agostinho_carrara.webp"
+    },
+    {
+      "id": "dona_herminia",
+      "label": "Dona Hermínia",
+      "image": "/images/cultura_pop_brasil/dona_herminia.webp"
+    }
   ]
 }
